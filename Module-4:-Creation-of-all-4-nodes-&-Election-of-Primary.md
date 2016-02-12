@@ -1,0 +1,104 @@
+### Similar to node Alpha, we will create 3 more nodes - Beta, Gamma and Delta
+
+**abft>` new node Beta`**
+<pre>
+...
+Beta connected to Alpha
+Alpha connected to Beta 
+<b>Nodes Gamma, and Delta are unreachable, will continue to retry in the background...</b>
+</pre>
+
+**abft> `new node Gamma`**
+<pre>
+…
+Gamma connected to Alpha
+Gamma connected to Beta
+Alpha connected to Gamma
+Beta connected to Gamma
+<b>Node Delta is unreachable, will continue to retry in the background...</b>
+</pre>
+
+**abft> `new node Delta`**
+<pre>
+…
+Delta connected to Alpha
+Delta connected to Beta
+Delta connected to Gamma
+Alpha connected to Delta
+Beta connected to Delta
+Gamma connected to Delta
+</pre>
+
+### Addition of Replicas on each Node
+
+> CLI output explanation (list is organised, actual CLI output sequence may differ)
+***
+
+After all the 4 nodes are created, nodes will start adding respective replicas...
+<pre>
+Alpha added replica Alpha:0 <b>(Master Instance) </b>
+Alpha added replica Alpha:1 <b>(Backup Instance) </b>
+</pre>
+
+Now node will nominate its replica to become primary...
+<pre>
+Alpha attempting to nominate a replica
+Alpha:1 nominating itself as primary
+</pre>
+
+Same steps will be followed by other nodes
+<pre>
+Beta added replica Beta:0
+Beta added replica Beta:1
+Beta attempting to nominate a replica
+Beta:1 nominating itself as primary
+...
+</pre>
+
+
+### Nomination and Election process
+
+<b>Now each node sends a message and NOMINATES a  random replica as  Primary </b> 
+_(Showing only selective results in tutorial. On Cli, this list will be unordered because it is an asynchronous operation)_
+
+<pre>
+Beta received node message from Alpha: NOMINATE(name='Alpha:0', instId=0, viewNo=0)
+Gamma received node message from Beta: NOMINATE(name='Beta:1', instId=1, viewNo=0)
+Delta received node message from Gamma: NOMINATE(name='Gamma:0', instId=0, viewNo=0)
+Alpha received node message from Delta: NOMINATE(name='Delta:1', instId=1, viewNo=0)
+Alpha received node message from Delta: NOMINATE(name='Alpha:0', instId=0, viewNo=0)
+Beta received node message from Delta: NOMINATE(name='Alpha:0', instId=0, viewNo=0)
+and so on..
+</pre>
+
+Now each node sends a message and ELECTS a  chosen replica as  Primary
+<pre>
+Gamma received node message from Beta: PRIMARY(name='Alpha:0', instId=0, viewNo=0)
+Delta received node message from Beta: PRIMARY(name='Alpha:0', instId=0, viewNo=0)
+Alpha received node message from Beta: PRIMARY(name='Alpha:0', instId=0, viewNo=0)
+Beta received node message from Alpha: PRIMARY(name='Beta:1', instId=1, viewNo=0)
+</pre>
+
+
+### Now each Node sets primary replica
+
+***
+Alpha:1 **setting primary** to: Alpha:1
+
+Beta:1 setting primary to: Alpha:1 so on...
+
+And,
+
+Beta:0 setting primary to: Beta:0
+
+Gamma:0 setting primary to: Beta:0
+
+Alpha:0 setting primary to: Beta:0
+...
+***
+
+### End result 
+<pre>
+Instance 0 is our master instance, and it selects <b>Beta:0 as a primary replica</b> 
+Instance 1 is our backup instance, and it selects <b>Alpha:1 as a primary replica</b>
+</pre>
