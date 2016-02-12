@@ -1,10 +1,9 @@
 We create node using method format: `new node nodeName*`
 
-**abft> `new node Alpha`**
-
 <pre>
-<b>new node Alpha created</b>
+abft> new node Alpha
 
+<b>new node Alpha created</b></style>
 Alpha listening at IP, port
 Alpha looking for other nodes
 Alpha trying to connecting to other node, Gamma at host='127.0.0.1', port=7564
