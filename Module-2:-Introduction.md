@@ -2,7 +2,7 @@ In this tutorial, we will stand up a simple consensus pool consisting of four in
 
 **Some of the key points to remember:**
 
-* At most **`f = ⌊(N-1)/3⌋ nodes`** (physical machine) are faulty, i.e. lower bound of (N-1)/3  e.g If **`Nodes (N) = 4`**, then **faulty node `(f) = 1`**
+* At most **`f = ⌊(N-1)/3⌋ nodes`** (physical machines) are faulty, i.e. lower bound of (N-1)/3  e.g If **`Nodes (N) = 4`**, then **faulty node `(f) = 1`**
 * Each node runs f+1 protocol instances. If there are 4 nodes, then faulty node(f) = 1 and protocol **instances will be 2**
 
 **For ABFT to correctly work it is important that at least one “correct” node receives the client request. For this reason, the client should send to at least f + 1 nodes.**
