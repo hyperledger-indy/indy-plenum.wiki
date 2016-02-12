@@ -1,4 +1,4 @@
-# Zeno, For the Distributed System Community
+# Zeno, For the Distributed Systems Community
 
 ### Written by the Evernym Team
 
