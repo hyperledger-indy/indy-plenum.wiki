@@ -1,6 +1,7 @@
-_TO DO: It should happen automatically without user typing the method explicitly_
+Client receives a reply from each node. This process happens automatically, but in this tutorial we have created a command that triggers the reply from the node to the client. 
 
-Method Name : `getreply [clientName]`
+
+To get the reply following command is used:  `getreply [clientName]`
 
 <pre>
 <b>abft> getreply myclient 1</b>
