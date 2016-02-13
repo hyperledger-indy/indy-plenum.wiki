@@ -61,7 +61,7 @@ Beta:1 nominating itself as primary
 
 ### Nomination and Election process
 
-<b>Now each node sends a message and NOMINATES a  random replica as  Primary </b>
+<b>a. Now each node sends a message and NOMINATES a  random replica as  Primary </b>
 
 ****What is a view?**** If the primary of the master instance is found to be malicious, then a new primary is chosen via a new election process, and the view is changed. To know more about ABFTs Monitoring Mechanism and Protocol Instance Change Mechanism of node, go through [Get Started](https://docs.google.com/document/d/1MtGYbf9EtIGKHZ8g_RaoXVutegTnXu2Lzb09mJGtyxA/edit?usp=sharing) 
  
@@ -76,7 +76,7 @@ Alpha received node message from Delta: NOMINATE(name='Beta:0', instId=0, viewNo
 Beta received node message from Delta: NOMINATE(name='Beta:0', instId=0, viewNo=0) <b>and so on..</b>
 </pre>
 
-<b>Now each node sends a message and ELECTS a  chosen replica as  Primary</b>
+<b>b. Now each node sends a message and ELECTS a  chosen replica as  Primary</b>
 <pre>
 Gamma received node message from Beta: PRIMARY(name='Alpha:1', instId=0, viewNo=0)
 Delta received node message from Beta: PRIMARY(name='Alpha:1', instId=0, viewNo=0)
