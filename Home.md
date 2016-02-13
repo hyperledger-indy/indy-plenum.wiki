@@ -1,6 +1,6 @@
 # Zeno, For the Distributed Systems Community
 
-### Written by the Evernym Team
+### By Evernym
 
 Zeno is an implementation of a consensus protocol that tries to handle the problem of byzantine failures in distributed systems in an elegant manner
 
@@ -10,4 +10,4 @@ This tutorial assumes an intermediate level knowledge of Python, basics of distr
 
 ### Contributors
 
-This is a collaborative document. Have something to add? See a typo? Fork and issue a pull request on Github. Any and all contributions are welcome.
+This is a collaborative document written by Evernym team. Have something to add? See a typo? Fork and issue a pull request on Github. Any and all contributions are welcome.
