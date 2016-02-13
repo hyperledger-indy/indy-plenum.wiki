@@ -13,6 +13,7 @@ Request submitted. Request ID: 1
 
 To know more, go through the protocol overview in detail [Getting Started](https://docs.google.com/document/d/1MtGYbf9EtIGKHZ8g_RaoXVutegTnXu2Lzb09mJGtyxA/edit?usp=sharing)
 
+(Source: <a href="http://pakupaku.me/plaublin/rbft/5000a297.pdf" target="_blank">RBFT: Redundant Byzantine Fault Tolerance</a>)
 ***
 
 <pre>
