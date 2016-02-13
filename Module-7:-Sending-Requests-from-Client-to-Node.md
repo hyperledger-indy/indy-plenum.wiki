@@ -4,7 +4,7 @@
 _CLI output explanation in an organised format)_
 
 <Pre>
-<b>abft> sendmsg myclient {"buy"}</b>
+<b>abft> sendmsg myclient {"we":"so cool"}</b>
 
 Request submitted. Request ID: 1
 </Pre>
