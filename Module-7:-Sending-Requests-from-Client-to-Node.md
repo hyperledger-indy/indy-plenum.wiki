@@ -13,7 +13,6 @@ Request submitted. Request ID: 1
 
 To know more, go through the protocol overview in detail [Getting Started](https://docs.google.com/document/d/1MtGYbf9EtIGKHZ8g_RaoXVutegTnXu2Lzb09mJGtyxA/edit?usp=sharing)
 
-(Source: <a href="https://github.com/evernym/Zeno/wiki/Tutorial-1:-Installation" target="_blank">Step 1: Installation</a>)
 ***
 
 <pre>
