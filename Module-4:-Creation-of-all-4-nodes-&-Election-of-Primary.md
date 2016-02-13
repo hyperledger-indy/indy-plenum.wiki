@@ -55,10 +55,14 @@ Beta:1 nominating itself as primary
 ...
 </pre>
 
+> ![Depiction of Nodes, Instances, Replicas, and Primary at View 0]    (https://api.evernym.com/api24/rest/file/ee11caaf-de11-4de1-9028-5d4fa842bba8/Nodes,%20Instances,%20Replicas,%20Primary.png)
 
 ### Nomination and Election process
 
-<b>Now each node sends a message and NOMINATES a  random replica as  Primary </b> 
+<b>Now each node sends a message and NOMINATES a  random replica as  Primary </b>
+
+****What is a view?**** If the Primary of the master instance is found to malicious, then a new primary is chosen via new election process and the view is changed. To know more about ABFTs monitoring mechanism of node, go through [Get Started](https://docs.google.com/document/d/1MtGYbf9EtIGKHZ8g_RaoXVutegTnXu2Lzb09mJGtyxA/edit?usp=sharing) 
+ 
 _(Showing only selective results in tutorial. On Cli, this list will be unordered because it is an asynchronous operation)_
 
 <pre>
@@ -70,7 +74,7 @@ Alpha received node message from Delta: NOMINATE(name='Beta:0', instId=0, viewNo
 Beta received node message from Delta: NOMINATE(name='Beta:0', instId=0, viewNo=0) <b>and so on..</b>
 </pre>
 
-Now each node sends a message and ELECTS a  chosen replica as  Primary
+<b>Now each node sends a message and ELECTS a  chosen replica as  Primary</b>
 <pre>
 Gamma received node message from Beta: PRIMARY(name='Alpha:1', instId=0, viewNo=0)
 Delta received node message from Beta: PRIMARY(name='Alpha:1', instId=0, viewNo=0)
