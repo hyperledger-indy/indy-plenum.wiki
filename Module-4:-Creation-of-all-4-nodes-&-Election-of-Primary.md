@@ -40,7 +40,7 @@ Alpha added replica Alpha:0 <b>(Master Instance) </b>
 Alpha added replica Alpha:1 <b>(Backup Instance) </b>
 </pre>
 
-Now node will nominate its replica to become primary...
+Now node will nominate its replica to become primary if it has not already received a nomination. If it has received a nomination already, it will broadcast that nomination to all other nodes...
 <pre>
 Alpha attempting to nominate a replica
 Alpha:1 nominating itself as primary
