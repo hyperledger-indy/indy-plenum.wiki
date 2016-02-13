@@ -2,7 +2,7 @@
 
 Async Byzantine Fault Tolerant Protocol
 
-ABFT makes extensive use of coroutines and the async/await keywords in Python, and as such, requires Python version 3.5.0 or later.
+ABFT makes extensive use of advance concepts of Python, and as such, requires Python version 3.5.0 or later.
 
 ***
 
@@ -10,17 +10,17 @@ ABFT makes extensive use of coroutines and the async/await keywords in Python, a
 
 `pip install virtualenv`
 
-**Create a virtual environment for Zeno**
+**Using virtual environment for Zeno**
 
 `virtualenv -p /usr/bin/python3.5 virtual-zeno`
 
-**Source to your virtual environment**
+**Activate your virtual environment**
 
 `source virtual-zeno/bin/activate`
 
 **Clone the repo**
 
-`Repo clone link`
+`Repo clone link` <b>(add a link here)</b>
 
 **After cloning the repo, from the root directory of the repo, install it**
 
