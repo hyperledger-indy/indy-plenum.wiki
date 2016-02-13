@@ -7,7 +7,7 @@ This tutorial assumes an intermediate level knowledge of Python, basics of distr
 
 ### Contributors
 
-This is a collaborative document written by Evernym team. Have something to add? See a typo? Fork and issue a pull request on Github. Any and all contributions are welcome.
+This is a collaborative document written by Evernym team. Have something to add? See a typo? Fork and issue a pull request. Any and all contributions are welcome.
 
 ## Our Solution
 
