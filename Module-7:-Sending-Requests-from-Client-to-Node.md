@@ -20,7 +20,7 @@ Request submitted. Request ID: 1
 </pre>
 
 ### Now each node execute a 3 Phase Commit Protocol to order request
-> ![3 Phase Commit Protocol](https://api.evernym.com/api24/rest/file/a9c4b723-58da-4fd5-909f-c11aba526688/3-phase%20commit%20protocol.png)
+> ![3 Phase Commit Protocol](https://api.evernym.com/api24/rest/file/98292bb7-4e2f-439f-bf12-87036b003a36/COMMIT.png)
 
 **1. Each Node Sends a PROPAGATE to other nodes**
 ***
