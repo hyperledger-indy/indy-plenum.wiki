@@ -20,6 +20,8 @@ Request submitted. Request ID: 1
 </pre>
 
 ### Now each node execute a 3 Phase Commit Protocol to order request
+> ![3 Phase Commit Protocol](https://api.evernym.com/api24/rest/file/a9c4b723-58da-4fd5-909f-c11aba526688/3-phase%20commit%20protocol.png)
+
 **1. Each Node Sends a PROPAGATE to other nodes**
 ***
 
@@ -57,6 +59,7 @@ _Beta will send PRE-PREPARE to its replicas Alpha:1, Gamma:1, Delta:1_
 
 <b>Delta</b> received node message from <b>Alpha</b>: PREPREPARE(instId=1, v.. <b>And so on…</b>
 </pre>
+> ![](https://api.evernym.com/api24/rest/file/1600b36d-33bb-4004-9ede-cb1fe33173dc/PRE-prepare.png)
 
 **3. Each replica will receive a PREPARE messages from distinct replicas of the same protocol instance**
 
