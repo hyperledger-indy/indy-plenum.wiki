@@ -74,6 +74,7 @@ _Primary will receive 3 PREPARE and non replica will receive 2 PREPARE_
 
 <b>Beta</b> received node message from <b>Gamma</b>: PREPARE(instId=0, viewNo=0, ppSeqNo=1, digest='c1c529a113dc829ada82e2c4a67c34438577ed30724c37f1c38dc4123e1a23d5') <b>And so on…</b>
 </pre>
+> ![Prepare](https://api.evernym.com/api24/rest/file/ab405e01-fcf4-476c-ae4d-45cf8da57802/Prepare.png)
 
 **4. Each replica will receive a COMMIT messages from distinct replicas of the same protocol instance**
 
