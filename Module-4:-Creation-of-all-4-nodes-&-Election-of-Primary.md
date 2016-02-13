@@ -62,40 +62,36 @@ Beta:1 nominating itself as primary
 _(Showing only selective results in tutorial. On Cli, this list will be unordered because it is an asynchronous operation)_
 
 <pre>
-Beta received node message from Alpha: NOMINATE(name='Alpha:0', instId=0, viewNo=0)
-Gamma received node message from Beta: NOMINATE(name='Beta:1', instId=1, viewNo=0)
+Beta received node message from Alpha: NOMINATE(name='Alpha:1', instId=0, viewNo=0)
+Gamma received node message from Beta: NOMINATE(name='Beta:0', instId=1, viewNo=0)
 Delta received node message from Gamma: NOMINATE(name='Gamma:0', instId=0, viewNo=0)
 Alpha received node message from Delta: NOMINATE(name='Delta:1', instId=1, viewNo=0)
-Alpha received node message from Delta: NOMINATE(name='Alpha:0', instId=0, viewNo=0)
-Beta received node message from Delta: NOMINATE(name='Alpha:0', instId=0, viewNo=0)
-and so on..
+Alpha received node message from Delta: NOMINATE(name='Beta:0', instId=0, viewNo=0)
+Beta received node message from Delta: NOMINATE(name='Beta:0', instId=0, viewNo=0) <b>and so on..</b>
 </pre>
 
 Now each node sends a message and ELECTS a  chosen replica as  Primary
 <pre>
-Gamma received node message from Beta: PRIMARY(name='Alpha:0', instId=0, viewNo=0)
-Delta received node message from Beta: PRIMARY(name='Alpha:0', instId=0, viewNo=0)
-Alpha received node message from Beta: PRIMARY(name='Alpha:0', instId=0, viewNo=0)
-Beta received node message from Alpha: PRIMARY(name='Beta:1', instId=1, viewNo=0)
+Gamma received node message from Beta: PRIMARY(name='Alpha:1', instId=0, viewNo=0)
+Delta received node message from Beta: PRIMARY(name='Alpha:1', instId=0, viewNo=0)
+Alpha received node message from Beta: PRIMARY(name='Alpha:1', instId=0, viewNo=0)
+Beta received node message from Alpha: PRIMARY(name='Beta:0', instId=1, viewNo=0)
+Delta received node message from Beta: PRIMARY(name='Beta:0', instId=1, viewNo=0) <b>and so on..</b>
 </pre>
 
 
 ### Now each Node sets primary replica
-
+<pre>
 ***
-Alpha:1 **setting primary** to: Alpha:1
-
-Beta:1 setting primary to: Alpha:1 so on...
-
+Alpha:1 **setting primary** to: <b>Alpha:1</b>
+Beta:1 setting primary to: <b>Alpha:1</b> so on...
 And,
-
-Beta:0 setting primary to: Beta:0
-
-Gamma:0 setting primary to: Beta:0
-
-Alpha:0 setting primary to: Beta:0
+Beta:0 setting primary to: <b>Beta:0</b>
+Gamma:0 setting primary to:<b>Beta:0</b>
+Alpha:0 setting primary to:<b>Beta:0</b>
 ...
 ***
+</pre>
 
 ### End result 
 <pre>
