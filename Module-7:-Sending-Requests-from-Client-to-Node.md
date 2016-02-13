@@ -11,6 +11,8 @@ Request submitted. Request ID: 1
 
 ### Client sends the request to each node...
 
+To know more, go through the protocol overview in detail [Getting Started](https://docs.google.com/document/d/1MtGYbf9EtIGKHZ8g_RaoXVutegTnXu2Lzb09mJGtyxA/edit?usp=sharing)
+
 ***
 
 <pre>
