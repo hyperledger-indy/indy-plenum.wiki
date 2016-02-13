@@ -1,4 +1,4 @@
-We create node using method format: `new node nodeName*`
+A new node can be created using the command: `new node nodeName*`
 
 <pre>
 abft> new node Alpha
