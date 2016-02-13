@@ -3,7 +3,7 @@ Zeno is an implementation of a consensus protocol that tries to handle the probl
 
 ### Introduction
 
-This tutorial assumes an intermediate level knowledge of Python, basics of distributed systems, concurrency but not much else. The goal is to give you an overview of the consensus protocol technology that helps you overcome the existing concurrency problems in a distributed system. We recommend going through [Getting Started](https://docs.google.com/document/d/1MtGYbf9EtIGKHZ8g_RaoXVutegTnXu2Lzb09mJGtyxA/edit?usp=sharing)
+This tutorial assumes an intermediate level knowledge of Python, basics of distributed systems, concurrency but not much else. The goal is to give you an overview of the consensus protocol technology that helps to overcome cases of Byzantine failures (random, spurious faults, or malicious, intelligent attacks) in a distributed system. We recommend going through [Getting Started] (https://docs.google.com/document/d/1MtGYbf9EtIGKHZ8g_RaoXVutegTnXu2Lzb09mJGtyxA/edit?usp=sharing) to know more about Byzantine faults and Failures, origin of BFT and info on underlying principles of Zeno  
 
 ### Contributors
 
@@ -17,4 +17,3 @@ For even the best ones Prime, performance degradation is at least 78%. We have i
 (Source: [“RBFT: Redundant Byzantine Fault Tolerance”](http://pakupaku.me/plaublin/rbft/5000a297.pdf))
 
 In ABFT, On the nodes, we execute multiple instances of the same BFT protocol. All the instances order the requests, but only the requests ordered by one of the instances, called the master instance, are actually executed. To see the Protocol in action, you can go through this tutorial.
-
