@@ -94,3 +94,14 @@ Delta:1 sending ORDERED
 Gamma:0 sending ORDERED
 Beta:0 sending ORDERED
 </pre>
+
+### Client receives a reply from each node. 
+
+<pre>
+a. Client <b>myclient</b> got msg from node <b>DeltaC</b>: {'op': 'REPLY', 'viewNo': 0, 'reqId': 1, 'result': {'txnId': 'd5458d2f5eb491c01baeab4b5cb6192e5a7acb59c30104b393deb210bcaa7b02'}}
+
+b. Client <b>myclient</b> got msg from node <b>GammaC</b>: {'op': 'REPLY', 'viewNo': 0, 'reqId': 1, 'result': {'txnId': 'd5458d2f5eb491c01baeab4b5cb6192e5a7acb59c30104b393deb210bcaa7b02'}}
+
+c. Client <b>myclient</b> got msg from node <b>BetaC</b>: {'op': 'REPLY', 'viewNo': 0, 'reqId': 1, 'result': {'txnId': 'd5458d2f5eb491c01baeab4b5cb6192e5a7acb59c30104b393deb210bcaa7b02'}}
+</pre>
+<b>_Client verifies that the nodes are in agreement. When the client receives (f+1) VALID and matching  from different nodes, then it accepts reply as the result of the execution of the request._</b>
