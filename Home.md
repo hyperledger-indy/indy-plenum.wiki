@@ -14,6 +14,6 @@ This is a collaborative document written by Evernym team. Have something to add?
 Many Byzantine fault tolerant replication protocols are proposed to solve the problem of byzantine faults and failures. "Practical Byzantine Fault Tolerance" (PBFT) algorithm is one such example. PBFT provides high-performance Byzantine state machine replication by processing thousands of requests per second with sub-millisecond latency. But the performance of these BFT protocols degrades marginally when a fault or a failure occurs.
 
 For even the best ones Prime, performance degradation is at least 78%. We have implemented a new approach ABFT (Async Byzantine Fault Tolerant Protocol) to solve above issue. ABFT provides high throughput even in faulty systems, and ABFT protocols performance degradation is as low as 3% 
-(Source: <a href="http://pakupaku.me/plaublin/rbft/5000a297.pdf" target="_blank"><span style="color:red;">RBFT: Redundant Byzantine Fault Tolerance</span></a>)
+(Source: <a href="http://pakupaku.me/plaublin/rbft/5000a297.pdf" target="_blank">RBFT: Redundant Byzantine Fault Tolerance</a>)
 
 In ABFT, On the nodes, we execute multiple instances of the same BFT protocol. All the instances order the requests, but only the requests ordered by one of the instances, called the master instance, are actually executed. To see the Protocol in action, you can go through this tutorial.
