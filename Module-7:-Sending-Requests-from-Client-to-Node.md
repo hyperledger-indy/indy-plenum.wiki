@@ -34,10 +34,12 @@ Request submitted. Request ID: 1
 </pre>
 
 
-**2. All Primary replicas (In our case Alpha:0 and Beta:1) sends a PREPREPARE message to all the non primary replicas of their instance.**
+**2. All Primary replicas (In our case Alpha:0 and Beta:1) sends a PRE-PREPARE message to all the non primary replicas of their instance.**
 
-_i.e Alpha will send PREPREPARE to Beta, Gamma, Delta_
-_Beta will send PREPREPARE to Alpha, Gamma, Delta_
+_i.e Alpha will send PRE-PREPARE to its replicas Beta:0, Gamma:0, Delta:0_
+
+_Beta will send PRE-PREPARE to its replicas Alpha:1, Gamma:1, Delta:1_
+
 
 ***
 
