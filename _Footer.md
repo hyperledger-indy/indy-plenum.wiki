@@ -1,1 +1,0 @@
-[Previous](https://github.com/evernym/Zeno/wiki/Module-1:-Installation) `                                                    ` [Next](https://github.com/evernym/Zeno/wiki/Module-3:--Creation-of-a-single-node)
