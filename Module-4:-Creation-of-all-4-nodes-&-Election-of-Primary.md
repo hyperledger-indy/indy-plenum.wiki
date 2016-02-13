@@ -34,7 +34,9 @@ Gamma connected to Delta
 > CLI output explanation (list is organised, actual CLI output sequence may differ)
 ***
 
-After all the 4 nodes are created, nodes will start adding respective replicas...
+After all the 4 nodes are created, nodes will start adding respective replicas (replica is nothing but the copy of state machine on the node, and a node can have multiple such copies)...
+
+_For F faulty nodes (in our case F =1), it must have F+1 copies (also called replicas)_
 <pre>
 Alpha added replica Alpha:0 <b>(Master Instance) </b>
 Alpha added replica Alpha:1 <b>(Backup Instance) </b>
