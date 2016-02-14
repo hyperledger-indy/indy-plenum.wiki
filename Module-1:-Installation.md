@@ -1,8 +1,8 @@
-**To use Zeno, follow below installation instructions to setup CLI environment on your machine**
+**To play with Zeno, follow the steps below to install it and run the command-line interface on your machine**
 
-Async Byzantine Fault Tolerant Protocol
+Zeno Byzantine Fault Tolerance
 
-ABFT makes extensive use of advance concepts of Python, and as such, requires Python version 3.5.0 or later.
+Zeno uses async/await coroutines, and therefore, requires Python version 3.5.0 or later. (Let us know if you want to use the protocol on an earlier version of Python, especially if you're willing to contribute to the back-porting effort.)
 
 ***
 
