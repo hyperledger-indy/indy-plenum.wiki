@@ -18,6 +18,7 @@ This tutorial assumes that you have a basic understanding of Byzantine Agreement
 _Don't worry if you don't fully understand the first time through; a full understanding isn't required to see it in action. Just refer back to this list if you need to as you go through the tutorial._
 
 * A **node** is a physical machine that holds one replica per instance. The nodes are known to each other, and a registry of known nodes is shared before starting a consensus pool.
+* A **consensus pool** is a collection of nodes that execute requests a submitted by **clients**, pursuant to the rules of the protocol.
 * A **replica** is one node's representative to an instance. A replica lives at the intersection of a node and a protocol instance. It lives on one node, and is dedicated to one and only one instance.
 * A protocol **instance** is a logical construct that spans across all nodes, consisting of a replica from every node. Only one instance is the "Master" at a time.
 * One replica per instance must be a Primary, and that replica is decided in an election.
