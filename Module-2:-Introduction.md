@@ -13,9 +13,16 @@ This tutorial assumes that you have a basic understanding of Byzantine Agreement
 
 ![ABFT Model](https://api.evernym.com/api24/rest/file/292fa197-9104-4176-87f8-4f75e30f28cd/ABFT_Schema.png)
 
-**Some of the key points to remember:**
+**Some key points to remember:**
 
-* At most **`f = ⌊(N-1)/3⌋ nodes`** (physical machines) are faulty, i.e. lower bound of (N-1)/3  e.g If **`Nodes (N) = 4`**, then **faulty node `(f) = 1`**
-* Each node runs f+1 protocol instances. If there are 4 nodes, then faulty node(f) = 1 and protocol **instances will be 2**
+* A node is a physical machine that holds one replica per instance.
+* At most **`f = (N-1)/3`** nodes are faulty, i.e. lower bound of (N-1)/3  e.g If nodes **`N = 4`**, then the max number of faulty nodes is **`f = (4-1)/3 = 1`**.
+* From the other perspective, the number of nodes needed to tolerate **`f`** faulty nodes is **`N = 3f + 1`**.
+* A protocol instance is a logical construct that spans across all nodes, consisting of a replica from every node.
+* One replica per instance must be a Primary, and which replica is decided in an election.
+* A node cannot have more than one Primary replica.
+* Each node runs **`f + 1`** protocol instances. If there are nodes **`N = 4`**, then faulty nodes **`f = 1`** and protocol instances will be **`i = 1 + 1 = 2`**.
+* Almost every decision made in the protocol is made through consensus of a quorum of replicas. Given that **`f`** is the maximum number of faulty nodes, the number required for a quorum is **`q = N - f`**. Given from above that **`N = 3f + 1`**, through substitution we can see that **`q = (3f + 1) - f = 2f + 1`**.
+
 
 **For ABFT to correctly work it is important that at least one “correct” node receives the client request. For this reason, the client should send to at least f + 1 nodes.**
