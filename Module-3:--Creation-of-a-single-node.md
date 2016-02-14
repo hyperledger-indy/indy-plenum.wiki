@@ -17,4 +17,4 @@ Notice the bold line above. Key exchange is an important part of secure interact
 
 Other strategies exist, including one where the verification key for each node is known ahead of time. Zeno can handle multiple consensus pool bootstrapping and key exchange strategies.
 
-* A note about the CLI. The CLI is asynchronous. There is a message loop running in the background that services any nodes and clients that are created. As a result, the activity is shown above the prompt. And don't worry if the order seems off. In an asynchronous consensus protocol, the ordering of things can vary where it isn't important.
+* NOTE: Zeno is asynchronous from the ground up. The CLI is necessarily asynchronous. As a result, activity is shown above the prompt, even as you're entering a command. And don't worry if the order seems off. In an asynchronous consensus protocol, the ordering of things can vary where it isn't important.
