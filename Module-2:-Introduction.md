@@ -15,7 +15,7 @@ This tutorial assumes that you have a basic understanding of Byzantine Agreement
 
 #### Some protocol definitions and rules:
 
-_Don't worry if you don't fully understand; just refer back to this list as you go through the tutorial._
+_Don't worry if you don't fully understand the first time through; just refer back to this list as you go through the tutorial._
 
 * A **node** is a physical machine that holds one replica per instance.
 * A **replica** is one node's representative to an instance. A replica lives at the intersection of a node and a protocol instance. It lives on one node, and is dedicated to one and only one instance.
