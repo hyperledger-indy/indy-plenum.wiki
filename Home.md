@@ -8,7 +8,7 @@ In addition to using RBFT, Zeno leverages RAET: Reliable Asynchronous Event Tran
 
 Where Zeno differs from RBFT is that instead of using Message Authentication Codes, every communication is digitally signed using Curve25519. While MAC authenticators are computationally less expensive to verify than digital signatures, we feel that given the foreseeable protocol applications today, the security trade-offs of using MACs would be too high.
 
-Also, RBFT does not specify the election process, that is, how the primaries of each protocol instance are selected. We've implemented a process that applies a voting to select the primary. The election strategy is plug-able, meaning another strategy with different security and performance characteristics could be substituted easily.
+Also, RBFT does not specify the election process, that is, how the primaries of each protocol instance are selected. We've implemented a process that applies a voting to select the primary. The election strategy is pluggable, meaning another strategy with different security and performance characteristics could be substituted easily.
 
 ### The Tutorial
 
@@ -29,7 +29,7 @@ Feel free to run the tests. Though we are light on unit tests, we have a number 
 ## Future improvements
 
 We are continuing to add to this protocol. Upcoming improvements include:
-* Plugable blacklisting strategies
+* Pluggable blacklisting strategies
 * Bootstrapping and authentication schemes (clients and nodes)
 * Persistence adapters (ledger/DHT/database)
 * Enhance tests with more Byzantine faults and categorized malicious behaviors
