@@ -1,4 +1,5 @@
 In this tutorial, we will stand up a very small consensus pool consisting of four independent nodes. _(Four is the minimum number of nodes required for a consensus pool that can tolerate one malicious or non-performing node.)_ In this tutorial, we will demonstrate:
+
 1. initial bootstrapping (including key sharing)
 1. creation of Replicas,
 1. the election of Primaries for each Instance,
