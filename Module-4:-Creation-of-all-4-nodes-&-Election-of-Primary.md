@@ -1,4 +1,7 @@
-### Similar to node Alpha, we will create 3 more nodes - Beta, Gamma and Delta
+### Creating more nodes
+
+Let's create the second node, Beta.
+
 ```
 zeno> new node Beta
 ```
@@ -13,6 +16,16 @@ Beta looking for Alpha at 127.0.0.1:8001
 Beta looking for Delta at 127.0.0.1:8007
 Beta looking for Gamma at 127.0.0.1:8005
 </pre>
+
+Notice, now that Beta has been created, Alpha and Beta can connect. If 60 seconds had passed since Alpha was created, Alpha's key sharing would have timed out. Alpha would be able to connect to Beta, but not the other way around. Zeno employs a bi-directional join algorithm that allows either node to initiate the connection when key sharing is enabled.
+
+The first time a node starts, it automatically key shares. This behavior can be configured. If key sharing times out, and you want to enable it again, you can do it with the following command:
+
+```
+zeno> node Alpha keyshare
+```
+
+Now let's create Gamma.
 
 ```
 zeno> new node Gamma
@@ -30,6 +43,10 @@ Gamma looking for Alpha at 127.0.0.1:8001
 <b>Gamma now connected to Alpha</b>
 <b>Alpha now connected to Gamma</b>
 </pre>
+
+
+ELECTION STUFF SHOULD SHOW UP HERE
+
 
 ```
 zeno> new node Delta
