@@ -1,27 +1,28 @@
-**To play with Zeno, follow the steps below to install it and run the command-line interface on your machine**
-
-Zeno Byzantine Fault Tolerance
+### Spin up your own consensus protocol
 
 Zeno uses async/await coroutines, and therefore, requires **Python 3.5.0 or later**. (Let us know if you want to use the protocol on an earlier version of Python, especially if you're willing to contribute to the back-porting effort.)
 
-***
+##### Clone this repo https://github.com/evernym/Zeno
+```
+git clone https://github.com/evernym/Zeno
+```
 
-**Clone this repo https://github.com/evernym/Zeno**
+##### From the root directory of the repo, install it
+```
+pip install -e .
+```
 
-`git clone https://github.com/evernym/Zeno`
+##### From here, you can play with the command-line interface
+```
+python -m abft.cli
+```
 
-**From the root directory of the repo, install it**
+For convenience, you can run the cli through a script
+```
+scripts/cli
+```
 
-`pip install -e .`
-
-**From here, you can play with the command-line interface**
-
-`python -m abft.cli`
-
-For convenience, we included a script
-
-`scripts/cli`
-
-**Or you can run the tests**
-
-`python -m abft.test`
+##### Or you can run the tests
+```
+python -m abft.test
+```
