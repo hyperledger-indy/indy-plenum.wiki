@@ -19,13 +19,15 @@ _Don't worry if you don't fully understand the first time through; a full unders
 
 * A **node** is a physical machine that holds one replica per instance.
 * A **replica** is one node's representative to an instance. A replica lives at the intersection of a node and a protocol instance. It lives on one node, and is dedicated to one and only one instance.
-* A protocol **instance** is a logical construct that spans across all nodes, consisting of a replica from every node.
+* A protocol **instance** is a logical construct that spans across all nodes, consisting of a replica from every node. Only one instance is the "Master" at a time.
 * One replica per instance must be a Primary, and that replica is decided in an election.
 * A node cannot have more than one Primary replica.
 * At most **`f = (N-1)/3`** nodes are faulty, i.e. lower bound of (N-1)/3  e.g If nodes **`N = 4`**, then the max number of faulty nodes is **`f = (4-1)/3 = 1`**.
 * From the other perspective, the number of nodes needed to tolerate **`f`** faulty nodes is **`N = 3f + 1`**.
 * Each node runs **`f + 1`** protocol instances. If there are nodes **`N = 4`**, then faulty nodes **`f = 1`** and protocol instances will be **`i = 1 + 1 = 2`**.
 * Almost every decision made in the protocol is made through consensus of a quorum of replicas. Given that **`f`** is the maximum number of faulty nodes, the number required for a quorum is **`q = N - f`**. Given from above that **`N = 3f + 1`**, through substitution we can see that **`q = (3f + 1) - f`**. Simplified, we see that a quorum is **`q = 2f + 1`**.
+* A client submits requests to all nodes, but through Propagation, it only needs to send it to **`f + 1`** nodes.
+* A client can trust a reply is correct if it gets replies from at least **`f + 1`** nodes, and the replies are consistent.
 
 
 **For ABFT to correctly work it is important that at least one “correct” node receives the client request. For this reason, the client should send to at least f + 1 nodes.**
