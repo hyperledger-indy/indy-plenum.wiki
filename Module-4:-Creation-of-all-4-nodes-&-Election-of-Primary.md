@@ -17,17 +17,21 @@ Beta looking for Delta at 127.0.0.1:8007
 Beta looking for Gamma at 127.0.0.1:8005
 </pre>
 
-* NOTE: The output for the CLI comes from a subset of entries in send to logs. Alpha and Beta are both running in the same Python process, but they don't know about each other except through the protocol. They may as well be 10,000 miles away. As a result, you'll see output in the CLI that looks redundant. That is because each node is logging it's activity independent of the others. The cli lets us see those lines side by side, but in a real-world implementation, they would all be in their own log files.
-
 Notice the two "now connected" lines above. Now that Beta has been created, Alpha and Beta can connect.
 
-If 60 seconds had passed since Alpha was created, Alpha's key sharing would have timed out. Alpha would be able to connect to Beta, but not the other way around. Zeno employs a bi-directional join algorithm that allows either node to initiate the connection when key sharing is enabled.
+> NOTE: The output for the CLI comes from a subset of entries in send to logs. Alpha and Beta are both running in the same Python process, but they don't know about each other except through the protocol. They may as well be 10,000 miles away. As a result, you'll see output in the CLI that looks redundant. That is because each node is logging it's activity independent of the others. The cli lets us see those lines side by side, but in a real-world implementation, they would all be in their own log files.
 
-The first time a node starts, it automatically key shares. This behavior can be configured. If key sharing times out, and you want to enable it again, you can do it with the following command:
 
-```
-zeno> node Alpha keyshare
-```
+
+
+
+> NOTE: If 60 seconds had passed since Alpha was created, Alpha's key sharing would have timed out. Alpha would be able to connect to Beta, but not the other way around. Zeno employs a bi-directional join algorithm that allows either node to initiate the connection when key sharing is enabled.
+
+> The first time a node starts, it automatically key shares. This behavior can be configured. If key sharing times out, and you want to enable it again, you can do it with the following command:
+
+> ```
+> zeno> node Alpha keyshare
+> ```
 
 Now let's create Gamma.
 
