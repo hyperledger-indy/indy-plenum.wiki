@@ -1,6 +1,8 @@
 ### Similar to node Alpha, we will create 3 more nodes - Beta, Gamma and Delta
+```
+zeno> new node Beta
+```
 
-**abft>` new node Beta`**
 <pre>
 Beta listening for other nodes at 127.0.0.1:8003
 Beta first time running; waiting for key sharing...
@@ -12,7 +14,10 @@ Beta looking for Delta at 127.0.0.1:8007
 Beta looking for Gamma at 127.0.0.1:8005
 </pre>
 
-**abft> `new node Gamma`**
+```
+zeno> new node Gamma
+```
+
 <pre>
 Gamma listening for other nodes at 127.0.0.1:8005
 Gamma first time running; waiting for key sharing...
@@ -26,7 +31,10 @@ Gamma looking for Alpha at 127.0.0.1:8001
 <b>Alpha now connected to Gamma</b>
 </pre>
 
-**abft> `new node Delta`**
+```
+zeno> new node Delta
+```
+
 <pre>
 Delta listening for other nodes at 127.0.0.1:8007
 Delta first time running; waiting for key sharing...
