@@ -22,7 +22,7 @@ This tutorial assumes that you have a basic understanding of Byzantine Agreement
 * One replica per instance must be a Primary, and which replica is decided in an election.
 * A node cannot have more than one Primary replica.
 * Each node runs **`f + 1`** protocol instances. If there are nodes **`N = 4`**, then faulty nodes **`f = 1`** and protocol instances will be **`i = 1 + 1 = 2`**.
-* Almost every decision made in the protocol is made through consensus of a quorum of replicas. Given that **`f`** is the maximum number of faulty nodes, the number required for a quorum is **`q = N - f`**. Given from above that **`N = 3f + 1`**, through substitution we can see that **`q = (3f + 1) - f = 2f + 1`**.
+* Almost every decision made in the protocol is made through consensus of a quorum of replicas. Given that **`f`** is the maximum number of faulty nodes, the number required for a quorum is **`q = N - f`**. Given from above that **`N = 3f + 1`**, through substitution we can see that **`q = (3f + 1) - f`**. Simplified, we see that a quorum is **`q = 2f + 1`**.
 
 
 **For ABFT to correctly work it is important that at least one “correct” node receives the client request. For this reason, the client should send to at least f + 1 nodes.**
