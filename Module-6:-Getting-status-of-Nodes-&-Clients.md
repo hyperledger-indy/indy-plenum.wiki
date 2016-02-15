@@ -21,9 +21,28 @@ zeno> status client Ralph
 
 <pre>
 Status for client: Ralph
-    age (seconds): 12
-    connected to: AlphaC, GammaC, DeltaC, BetaC
+    age (seconds): 45
+    connected to: GammaC, DeltaC, BetaC, AlphaC
     identifier: Ralph
-    verification key: 9C/O9IrTgI9Cd/G9vqwa+1SRWXIqi8nLx8usaNl59PQ=
+    verification key: b'5ae1f81394426a1c81c6ecface1b98b016145608fee0b030d5db7d7d0daa92fa'
     submissions: 0
 </pre>
+
+
+We can also see the status of a specific node.
+
+```
+zeno> status client Alpha
+```
+
+<pre>
+Status for node: Alpha
+    status: started
+    age (seconds): 185
+    connected nodes: Delta, Beta, Gamma
+    connected clients: Ralph
+    client verification keys: {'Ralph': b'5ae1f81394426a1c81c6ecface1b98b016145608fee0b030d5db7d7d0daa92fa'}
+</pre>
+
+Please notice Ralph's verification key is known by Alpha.
+
