@@ -12,7 +12,7 @@ Also, RBFT does not specify the election process, that is, how the primaries of 
 
 ### The Tutorial
 
-This tutorial assumes an interest in byzantine agreement but not much else. We'll try to teach some of the concepts as we go, but these protocols are sophisticated. The goal is to give you an overview of the workings of our consensus protocol that helps to overcome  Byzantine failures (random, spurious faults, or malicious, intelligent and coordinated attacks) in a distributed system. We refer you to the RBFT document if and when you'd like to know a bit more about RBFT. We recommend going through [Getting Started] (https://docs.google.com/document/d/1MtGYbf9EtIGKHZ8g_RaoXVutegTnXu2Lzb09mJGtyxA/edit?usp=sharing) to know more about Byzantine faults and failures, the origin of BFT, and more about Zeno.
+This tutorial assumes an interest in byzantine agreement but not much else. We'll try to teach some of the concepts as we go, but these protocols are sophisticated. The goal is to give you an overview of the workings of our consensus protocol that helps to overcome  Byzantine failures (random, spurious faults, or malicious, intelligent and coordinated attacks) in a distributed system. We refer you to the RBFT document if and when you'd like to know a bit more about RBFT. We recommend going through [basic definitions] (http://dictionary.sensagent.com/Byzantine_fault_tolerance/en-en/) to know more about Byzantine faults and failures, and the origin of BFT.
 
 ### Contributors
 
