@@ -1,4 +1,6 @@
-# Byzantine Fault Tolerance
+# Zeno, a high-performance Byzantine Fault Tolerant protocol
+
+## Byzantine Fault Tolerance
 Byzantine fault tolerance is a sub-field of fault tolerance research inspired by the Byzantine Generals' Problem, which is a generalized version of the Two Generals' Problem.
 
 **Byzantine Generals' Problem**
@@ -16,7 +18,7 @@ A Byzantine Fault is an arbitrary fault that occurs during the execution of an a
 * a failure may be due to arbitrary faults such as accidental (hardware failure), or malicious (compromised network mode)
 * arbitrary execution of a step other than the one indicated by the algorithm
 
-# Zeno, a high-performance Byzantine fault tolerant protocol
+## need something here
 
 Zeno is an implementation of **RBFT**, or Redundant Byzantine Fault Tolerance, a consensus algorithm proposed by Pierre-Louis Aublin, Sonia Ben Mokhtar, and Vivien Quéma. As described in their paper, existing BFT protocols use a special replica, called the "primary", which indicates to other replicas the order in which requests should be processed. This primary can be smartly malicious and degrade the performance of the system without being detected by correct replicas. Our evaluation shows that RBFT achieves similar performance as the most robust protocols when there is no failure and that, under faults, its maximum performance degradation is about 3%, whereas it is, at least, equal to 78% of existing protocols."
 
