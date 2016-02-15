@@ -1,20 +1,33 @@
-abft> `new client myclient`
+Let's create a client.
 
-CLI command entered: `new client myclient`
+```
+zeno> new client Ralph
+```
 
-**Client records details of all nodes**
 <pre>
 Client initialized with the following node registry:
-    Gamma listens at 127.0.0.1 on port 7565
-    Beta  listens at 127.0.0.1 on port 7563
-    Alpha listens at 127.0.0.1 on port 7561
-    Delta listens at 127.0.0.1 on port 7567
+    AlphaC listens at 127.0.0.1 on port 8002
+    BetaC  listens at 127.0.0.1 on port 8004
+    GammaC listens at 127.0.0.1 on port 8006
+    DeltaC listens at 127.0.0.1 on port 8008
+...
 </pre>
-**Client connects to each node**
+
+Notice that the registry is a bit different for a client. The node name has a letter 'C' appended to it, and the ip address is different. This is because every node has two network interfaces, one for communicating with nodes, and one for communicating with clients.
+
 <pre>
-Stack myclient starting at '127.0.0.1', 8080:
-    myclient connected to Gamma at '127.0.0.1', 7565
-    myclient connected  to Beta at '127.0.0.1', 7563
-    myclient connected  to Delta at '127.0.0.1', 7567
-    myclient connected  to Alpha at '127.0.0.1', 7561
+...
+Ralph listening for other nodes at 127.0.0.1:8101
+Ralph looking for AlphaC at 127.0.0.1:8002
+Ralph looking for GammaC at 127.0.0.1:8006
+Ralph looking for DeltaC at 127.0.0.1:8008
+Ralph looking for BetaC at 127.0.0.1:8004
+Ralph now connected to AlphaC
+Ralph now connected to GammaC
+Ralph now connected to DeltaC
+Ralph now connected to BetaC
 </pre>
+
+The client connects to each node.
+
+> NOTE: The client doesn't necessarily need to connect to every node. It could safely submit transactions and receive replies with **`f + 1`** nodes. In this case with **`f = 1`**, it could send it to only 2 nodes. However, sending it to all nodes offers redundancy.
