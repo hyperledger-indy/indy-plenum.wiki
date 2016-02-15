@@ -1,3 +1,21 @@
+# Byzantine Fault Tolerance
+Byzantine fault tolerance is a sub-field of fault tolerance research inspired by the Byzantine Generals' Problem, which is a generalized version of the Two Generals' Problem.
+
+**Byzantine Generals' Problem**
+
+Byzantine refers to the Byzantine Generals' Problem, an agreement problem (first proposed by Marshall Pease, Robert Shostak, and Leslie Lamport in 1980) in which generals of the Byzantine Empire's army must decide unanimously whether to attack some enemy army. It states that _"several divisions of the Byzantine army are camped outside an enemy city, each division commanded by its own general. The generals can communicate with one another only by messenger. After observing the enemy, they must decide unanimously upon a common plan of action._
+_However, some of the generals may be traitor, trying to prevent the loyal generals from reaching agreement...”_
+
+Byzantine Fault Tolerance (BFT) can be achieved if the loyal (non-faulty) generals have a unanimous agreement on their strategy. The objective of the byzantine fault tolerance is to be able to defend against Byzantine failures.
+
+**Byzantine Failures**
+
+A Byzantine Fault is an arbitrary fault that occurs during the execution of an algorithm by a distributed system. It encompasses these faults which are commonly referred to as "crash failures" and "send and omission failures". Byzantine failures may be loosely categorized as follows:
+
+* a failure to take another step in the algorithm, also known as a crash failure
+* a failure may be due to arbitrary faults such as accidental (hardware failure), or malicious (compromised network mode)
+* arbitrary execution of a step other than the one indicated by the algorithm
+
 # Zeno, a high-performance Byzantine fault tolerant protocol
 
 Zeno is an implementation of **RBFT**, or Redundant Byzantine Fault Tolerance, a consensus algorithm proposed by Pierre-Louis Aublin, Sonia Ben Mokhtar, and Vivien Quéma. As described in their paper, existing BFT protocols "use a special replica, called the primary, which indicates to other replicas the order in which requests should be processed. This primary can be smartly malicious and degrade the performance of the system without being detected by correct replicas. Our evaluation shows that RBFT achieves similar performance as the most robust protocols when there is no failure and that, under faults, its maximum performance degradation is about 3%, whereas it is at least equal to 78% for existing protocols."
@@ -12,7 +30,7 @@ Also, RBFT does not specify the election process, that is, how the primaries of 
 
 ### The Tutorial
 
-This tutorial assumes an interest in byzantine agreement but not much else. We'll try to teach some of the concepts as we go, but these protocols are sophisticated. The goal is to give you an overview of the workings of our consensus protocol that helps to overcome  Byzantine failures (random, spurious faults, or malicious, intelligent and coordinated attacks) in a distributed system. We refer you to the RBFT document if and when you'd like to know a bit more about RBFT. We recommend going through [basic definitions] (http://dictionary.sensagent.com/Byzantine_fault_tolerance/en-en/) to know more about Byzantine faults and failures, and the origin of BFT.
+This tutorial assumes an interest in byzantine agreement but not much else. We'll try to teach some of the concepts as we go, but these protocols are sophisticated. The goal is to give you an overview of the workings of our consensus protocol that helps to overcome  Byzantine failures (random, spurious faults, or malicious, intelligent and coordinated attacks) in a distributed system. We refer you to the RBFT document if and when you'd like to know a bit more about RBFT. 
 
 ### Contributors
 
