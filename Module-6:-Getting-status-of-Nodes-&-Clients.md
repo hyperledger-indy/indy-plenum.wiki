@@ -44,5 +44,5 @@ Status for node: Alpha
     client verification keys: {'Ralph': b'5ae1f81394426a1c81c6ecface1b98b016145608fee0b030d5db7d7d0daa92fa'}
 </pre>
 
-Please notice Ralph's verification key is known by Alpha.
+Please notice Ralph's verification key is known by Alpha. Client verification keys were discussed in [6. Client creation](https://github.com/evernym/Zeno/wiki/6.-Client-Creation)
 
