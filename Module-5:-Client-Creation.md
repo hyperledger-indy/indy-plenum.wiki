@@ -28,6 +28,6 @@ Ralph now connected to DeltaC
 Ralph now connected to BetaC
 </pre>
 
-The client connects to each node.
+A client in Zeno uses the same secure protocol for connecting to nodes as the nodes use to communicate with each other. In addition to secure communication between a client and the nodes, a client digitally signs its transactions. In order for that signature to be verified, the verification key should be securely bootstrapped into the consensus pool using an out of band mechanism. Several strategies exist for bootstrapping clients. For example, an existing client, trusted and authenticated by the consensus pool, could on-board a new client by submitting the new client's verification key to the consensus pool. For the purposes of demonstration, the cli bootstraps the client's identifier and verification key directly into the node's client authenticator.
 
 > NOTE: The client doesn't necessarily need to connect to every node. It could safely submit transactions and receive replies with **`f + 1`** nodes. In this case with **`f = 1`**, it could send it to only 2 nodes. However, sending it to all nodes offers redundancy.
