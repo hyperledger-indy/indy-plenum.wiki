@@ -13,13 +13,14 @@ Delta
 Ralph
 </pre>
 
+We can also see the status of a specific client.
+
 ```
 zeno> status client Ralph
 ```
 
 <pre>
 Status for client: Ralph
-    status: 2
     age (seconds): 12
     connected to: AlphaC, GammaC, DeltaC, BetaC
     identifier: Ralph
