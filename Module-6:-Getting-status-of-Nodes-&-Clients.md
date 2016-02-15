@@ -13,11 +13,14 @@ Delta
 Ralph
 </pre>
 
+```
+zeno> status client Ralph
+```
+
 <pre>
-abft> status client Ralph
 Status for client: Ralph
     status: 2
-    age (seconds): 1252
+    age (seconds): 12
     connected to: AlphaC, GammaC, DeltaC, BetaC
     identifier: Ralph
     verification key: 9C/O9IrTgI9Cd/G9vqwa+1SRWXIqi8nLx8usaNl59PQ=
