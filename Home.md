@@ -1,4 +1,4 @@
-# Zeno, a high-performance Byzantine Fault Tolerant protocol
+# Zeno Byzantine Fault Tolerant Protocol
 
 ## Byzantine Fault Tolerance
 Byzantine fault tolerance is a sub-field of fault tolerance research inspired by the Byzantine Generals' Problem, which is a generalized version of the Two Generals' Problem.
