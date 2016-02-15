@@ -56,7 +56,7 @@ We are continuing to add to this protocol. Upcoming improvements include:
 * Hardening, load testing, and randomized simulations
 * TBD
 
-## References:
+## References
 1. Pierre-Louis Aublin, Sonia Ben Mokhtar, Vivien Quéma: [“RBFT: Redundant Byzantine Fault Tolerance”](http://pakupaku.me/plaublin/rbft/5000a297.pdf) In Proceedings of the International Conference on Distributed Computing Systems (ICDCS), Philadelphia, USA, July 2013
 1. [RAET: Reliable Asynchronous Event Transport Protocol](https://github.com/saltstack/raet)
 1. [NaCl: Networking and Cryptography library](https://nacl.cr.yp.to/)
