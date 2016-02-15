@@ -6,7 +6,7 @@ Byzantine fault tolerance is a sub-field of fault tolerance research inspired by
 Byzantine refers to the Byzantine Generals' Problem, an agreement problem (first proposed by Marshall Pease, Robert Shostak, and Leslie Lamport in 1980) in which generals of the Byzantine Empire's army must decide unanimously whether to attack some enemy army. It states that _"several divisions of the Byzantine army are camped outside an enemy city, each division commanded by its own general. The generals can communicate with one another only by messenger. After observing the enemy, they must decide unanimously upon a common plan of action._
 _However, some of the generals may be traitor, trying to prevent the loyal generals from reaching agreement...”_
 
-Byzantine Fault Tolerance (BFT) can be achieved if the loyal (non-faulty) generals have a unanimous agreement on their strategy. The objective of the byzantine fault tolerance is to be able to defend against Byzantine failures.
+Byzantine Fault Tolerance (BFT) can be achieved if the loyal (non-faulty) generals have a unanimous agreement on their strategy. The objective of the Byzantine Fault Tolerance is to be able to defend against Byzantine failures.
 
 **Byzantine Failures**
 
