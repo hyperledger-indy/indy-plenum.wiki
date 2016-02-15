@@ -4,12 +4,12 @@ zeno> status
 ```
 
 <pre>
-<b>Following node(s) are up and running: </b>
+The following nodes are up and running: 
 Alpha
 Beta
-Gamma
 Delta
-<b>Following client(s) are up and running: </b>
+Gamma
+The following clients are up and running: 
 Ralph
 </pre>
 
