@@ -1,4 +1,4 @@
-# Zeno Byzantine Fault Tolerant Protocol
+# Plenum Byzantine Fault Tolerant Protocol
 
 ## Byzantine Fault Tolerance
 Byzantine fault tolerance is a sub-field of fault tolerance research inspired by the Byzantine Generals' Problem, which is a generalized version of the Two Generals' Problem.
@@ -18,15 +18,15 @@ A Byzantine Fault is an arbitrary fault that occurs during the execution of an a
 * a failure may be due to arbitrary faults such as accidental (hardware failure), or malicious (compromised network mode)
 * arbitrary execution of a step other than the one indicated by the algorithm
 
-## The Zeno protocol
+## The Plenum protocol
 
-Zeno is an implementation of **RBFT**, or Redundant Byzantine Fault Tolerance, a consensus algorithm proposed by Pierre-Louis Aublin, Sonia Ben Mokhtar, and Vivien Quéma. [As described in their paper](http://pakupaku.me/plaublin/rbft/5000a297.pdf), existing BFT protocols use a special replica, called the "primary", which indicates to other replicas the order in which requests should be processed. This primary can be smartly malicious and degrade the performance of the system without being detected by correct replicas. Our evaluation shows that RBFT achieves similar performance as the most robust protocols when there is no failure and that, under faults, its maximum performance degradation is about 3%, whereas it is, at least, equal to 78% for existing protocols."
+Plenum is an implementation of **RBFT**, or Redundant Byzantine Fault Tolerance, a consensus algorithm proposed by Pierre-Louis Aublin, Sonia Ben Mokhtar, and Vivien Quéma. [As described in their paper](http://pakupaku.me/plaublin/rbft/5000a297.pdf), existing BFT protocols use a special replica, called the "primary", which indicates to other replicas the order in which requests should be processed. This primary can be smartly malicious and degrade the performance of the system without being detected by correct replicas. Our evaluation shows that RBFT achieves similar performance as the most robust protocols when there is no failure and that, under faults, its maximum performance degradation is about 3%, whereas it is, at least, equal to 78% for existing protocols."
 
 RBFT implements a new approach whereby multiple instances of the protocol run simultaneously, a Master instance, and one or more Backup instances. All the instances order the requests, but only the requests ordered by the Master instance are actually executed. All nodes monitor the Master and compare its performance with that of the Backup instances. If the Master does not perform acceptably, it is considered malicious and replaced.
 
-In addition to using RBFT, Zeno leverages RAET: Reliable Asynchronous Event Transport Protocol, a high-performance, fault-tolerant communications protocol on top of UDP. RAET leverages Daniel J. Bernstein's Curve25519, a highly-secure high-performance elliptic curve.
+In addition to using RBFT, Plenum leverages RAET: Reliable Asynchronous Event Transport Protocol, a high-performance, fault-tolerant communications protocol on top of UDP. RAET leverages Daniel J. Bernstein's Curve25519, a highly-secure high-performance elliptic curve.
 
-Where Zeno differs from RBFT is that instead of using Message Authentication Codes, every communication is digitally signed using Curve25519. While MAC authenticators are computationally less expensive to verify than digital signatures, we feel that given the foreseeable protocol applications today, the security trade-offs of using MACs would be too high.
+Where Plenum differs from RBFT is that instead of using Message Authentication Codes, every communication is digitally signed using Curve25519. While MAC authenticators are computationally less expensive to verify than digital signatures, we feel that given the foreseeable protocol applications today, the security trade-offs of using MACs would be too high.
 
 Also, RBFT does not specify the election process, that is, how the primaries of each protocol instance are selected. We've implemented a process that applies a voting to select the primary. The election strategy is pluggable, meaning another strategy with different security and performance characteristics could be substituted easily.
 
@@ -40,7 +40,7 @@ This is a collaborative effort from the Evernym team. Have something to add? See
 
 ## The CLI
 
-To demonstrate the Zeno Protocol in action, we created a command-line interface (CLI) that creates a "sandbox" of sorts. In this sandbox, you can spin up a small consensus pool, spin up clients, send requests, and see them move through the system.
+To demonstrate the Plenum Protocol in action, we created a command-line interface (CLI) that creates a "sandbox" of sorts. In this sandbox, you can spin up a small consensus pool, spin up clients, send requests, and see them move through the system.
 
 We've tried to strike a balance between too much info, and not enough. Where the output can be a bit confusing, we'll call out what's happening. Also, the CLI generates a log file with a lot more detail. It might be useful to tail the log while you run the CLI to see what's happening. Also, you could attach to a running CLI process with a debugger (some of us use PyCharm) and really see what's going on.
 
