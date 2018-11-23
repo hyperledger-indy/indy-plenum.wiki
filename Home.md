@@ -24,27 +24,9 @@ Plenum is an implementation of **RBFT**, or Redundant Byzantine Fault Tolerance,
 
 RBFT implements a new approach whereby multiple instances of the protocol run simultaneously, a Master instance, and one or more Backup instances. All the instances order the requests, but only the requests ordered by the Master instance are actually executed. All nodes monitor the Master and compare its performance with that of the Backup instances. If the Master does not perform acceptably, it is considered malicious and replaced.
 
-In addition to using RBFT, Plenum leverages RAET: Reliable Asynchronous Event Transport Protocol, a high-performance, fault-tolerant communications protocol on top of UDP. RAET leverages Daniel J. Bernstein's Curve25519, a highly-secure high-performance elliptic curve.
-
-Where Plenum differs from RBFT is that instead of using Message Authentication Codes, every communication is digitally signed using Curve25519. While MAC authenticators are computationally less expensive to verify than digital signatures, we feel that given the foreseeable protocol applications today, the security trade-offs of using MACs would be too high.
-
-Also, RBFT does not specify the election process, that is, how the primaries of each protocol instance are selected. We've implemented a process that applies a voting to select the primary. The election strategy is pluggable, meaning another strategy with different security and performance characteristics could be substituted easily.
-
-### The Tutorial
-
-This tutorial assumes an interest in byzantine agreement but not much else. We'll try to teach some of the concepts as we go, but these protocols are sophisticated. The goal is to give you an overview of the workings of our consensus protocol that helps to overcome  Byzantine failures (random, spurious faults, or malicious, intelligent and coordinated attacks) in a distributed system. We refer you to the [RBFT document](http://pakupaku.me/plaublin/rbft/5000a297.pdf) if and when you'd like to know a bit more about RBFT. 
-
 ### Contributors
 
 This is a collaborative effort from the Evernym team. Have something to add? See a typo? Fork and submit a pull request. We've had fun creating it and would welcome your contribution.
-
-## The CLI
-
-To demonstrate the Plenum Protocol in action, we created a command-line interface (CLI) that creates a "sandbox" of sorts. In this sandbox, you can spin up a small consensus pool, spin up clients, send requests, and see them move through the system.
-
-We've tried to strike a balance between too much info, and not enough. Where the output can be a bit confusing, we'll call out what's happening. Also, the CLI generates a log file with a lot more detail. It might be useful to tail the log while you run the CLI to see what's happening. Also, you could attach to a running CLI process with a debugger (some of us use PyCharm) and really see what's going on.
-
-Feel free to run the tests. Though we are light on unit tests, we have a number of integration tests that demonstrate the protocol in a number of behaviors. We use py.test. 
 
 ## Future improvements
 
